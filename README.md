@@ -1,2 +1,17 @@
 # GeoQuest
- Interactive Geomatics Learning &amp; Daily Quizzes  
+
+نسخة أولية من موقع مراجعة الجيوماتكس بتصميم Dark Mode وألوان وردية/لافندر.
+
+## التشغيل
+افتحي `index.html` في المتصفح، أو ارفعي الملفات إلى مستودع GitHub وفعّلي GitHub Pages.
+
+## إضافة الأسئلة
+الموقع حاليًا يستقبل ملف JSON للأسئلة. استخدمي `questions/template.json` كقالب.
+- `subject`: أحد القيم `gis`, `remote`, `survey`, `analysis`, `python`
+- `topic`: اسم الموضوع أو المحاضرة
+- `question`: نص السؤال
+- `options`: الاختيارات
+- `answer`: رقم الاختيار الصحيح ويبدأ من صفر
+- `explanation`: شرح مختصر
+
+ملاحظة: هذه النسخة لا تستخرج الأسئلة تلقائيًا من PDF بعد. ارفعي الملخص في المحادثة، ونجهز ملف الأسئلة منه ثم تحمليه داخل الموقع.
